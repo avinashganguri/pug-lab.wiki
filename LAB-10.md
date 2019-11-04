@@ -4,7 +4,7 @@ ASE LAB EXERCISE 10
 
 1.	After signing up in Heroku, created an app called pug-lab and connected to GitHub.
 
-
+![](https://github.com/avinashganguri/pug-lab/blob/master/lab10%20pics/1.png)
  
 
 2.	After installing Heroku CLI in terminal, we login using
